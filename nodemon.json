@@ -1,0 +1,6 @@
+{
+  "watch": ["src", "index.js", ".env.local"],
+  "ext": "ts,js,json,local",
+  "ignore": ["dist", "node_modules", "uploads", ".test-uploads", "tests"],
+  "delay": 200
+}
