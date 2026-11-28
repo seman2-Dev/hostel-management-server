@@ -1,0 +1,11 @@
+node_modules/**
+.next
+.vercel
+next-env.d.ts
+dist
+uploads
+.test-uploads
+.env
+*.log
+coverage
+docs
